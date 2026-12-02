@@ -2,7 +2,7 @@
 
 ---
 
-> [!NOTE] Observações
+> [!NOTE] 
 >
 > _Compilado dos links disponíveis em sistemas públicos para facilitar o acesso às normas administrativas do CARF._
 >
